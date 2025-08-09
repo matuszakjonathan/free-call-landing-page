@@ -1,42 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book a Free Call</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f7f7f7;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 600px;
-            margin: 50px auto;
-            padding: 20px;
-            background-color: #fff;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-        h1 {
-            font-size: 24px;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-        p {
-            font-size: 16px;
-            text-align: center;
-            margin-bottom: 30px;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammaire Française</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <div class="container">
-        <h1>Book a Free Call with Our Team</h1>
-        <p>Fill out the form below to schedule your free call.</p>
-        <!-- Embed Google Form -->
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdy8LkfBs8ZZ5E5JG9FdyO5PlkC_6h6ivfwC6VLMLEUwqLbSw/viewform?embedded=true" width="640" height="688" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+  <button id="lang-toggle">EN</button>
+  <main>
+    <div class="lang lang-fr">
+      <h1>Grammaire Française</h1>
+      <section id="tenses">
+        <h2>Les temps verbaux</h2>
+        <table>
+          <tr><th>Temps</th><th>Usage</th><th>Formation</th><th>Exemple</th></tr>
+          <tr><td>Présent</td><td>Actions qui se déroulent maintenant ou vérités générales.</td><td>Radical + terminaisons (-e, -es, -e, -ons, -ez, -ent)</td><td>Je parle.</td></tr>
+          <tr><td>Passé composé</td><td>Actions terminées dans le passé.</td><td>Auxiliaire (avoir/être) + participe passé.</td><td>J'ai mangé.</td></tr>
+          <tr><td>Imparfait</td><td>Descriptions ou habitudes dans le passé.</td><td>Radical de nous + terminaisons (-ais, -ais, -ait, -ions, -iez, -aient)</td><td>Je parlais.</td></tr>
+          <tr><td>Futur simple</td><td>Actions à venir.</td><td>Radical du futur + terminaisons (-ai, -as, -a, -ons, -ez, -ont)</td><td>Je parlerai.</td></tr>
+          <tr><td>Conditionnel présent</td><td>Politesse ou hypothèse.</td><td>Radical du futur + terminaisons de l’imparfait.</td><td>Je voudrais.</td></tr>
+          <tr><td>Subjonctif présent</td><td>Doute ou désir après certaines expressions.</td><td>Radical de ils + terminaisons (-e, -es, -e, -ions, -iez, -ent)</td><td>Il faut que tu viennes.</td></tr>
+        </table>
+      </section>
+
+      <section id="prepositions">
+        <h2>Prépositions et articles</h2>
+        <table>
+          <tr><th>Forme</th><th>Usage</th><th>Exemple</th></tr>
+          <tr><td>à</td><td>Lieu ou destination</td><td>Je vais à Paris.</td></tr>
+          <tr><td>de</td><td>Origine ou possession</td><td>Je viens de Lyon.</td></tr>
+          <tr><td>au / aux</td><td>à + le / les</td><td>Je vais au cinéma; il parle aux enfants.</td></tr>
+          <tr><td>du / des</td><td>de + le / les</td><td>Je reviens du marché; l'histoire des villes.</td></tr>
+          <tr><td>en</td><td>Pays féminins, transports, matière</td><td>Je vais en Italie.</td></tr>
+          <tr><td>chez</td><td>Lieu chez une personne</td><td>Je vais chez le médecin.</td></tr>
+        </table>
+      </section>
+
+      <section id="pronouns">
+        <h2>Pronoms</h2>
+        <h3>Pronoms sujets</h3>
+        <p>je, tu, il/elle/on, nous, vous, ils/elles</p>
+
+        <h3>Pronoms COD</h3>
+        <table>
+          <tr><th>Pronom</th><th>Exemple</th></tr>
+          <tr><td>me</td><td>Il me voit.</td></tr>
+          <tr><td>te</td><td>Je te connais.</td></tr>
+          <tr><td>le/la</td><td>Je le prends.</td></tr>
+          <tr><td>nous</td><td>Elle nous aide.</td></tr>
+          <tr><td>vous</td><td>Ils vous attendent.</td></tr>
+          <tr><td>les</td><td>Je les invite.</td></tr>
+        </table>
+
+        <h3>Pronoms COI</h3>
+        <table>
+          <tr><th>Pronom</th><th>Exemple</th></tr>
+          <tr><td>me</td><td>Il me parle.</td></tr>
+          <tr><td>te</td><td>Je te réponds.</td></tr>
+          <tr><td>lui</td><td>Je lui écris.</td></tr>
+          <tr><td>nous</td><td>Il nous téléphone.</td></tr>
+          <tr><td>vous</td><td>Je vous écris.</td></tr>
+          <tr><td>leur</td><td>Elle leur explique.</td></tr>
+        </table>
+
+        <h3>y / en</h3>
+        <table>
+          <tr><th>Pronom</th><th>Usage</th><th>Exemple</th></tr>
+          <tr><td>y</td><td>Remplace un lieu</td><td>J'y vais.</td></tr>
+          <tr><td>en</td><td>Remplace de + chose / quantité</td><td>J'en ai.</td></tr>
+        </table>
+      </section>
+
+      <section id="adjectives">
+        <h2>Adjectifs</h2>
+        <ul>
+          <li>Accord en genre et nombre : un livre intéressant / des histoires intéressantes.</li>
+          <li>Adjectifs courts avant le nom : un petit livre, un bel homme.</li>
+          <li>Adjectifs possessifs : mon/ma/mes, ton/ta/tes, son/sa/ses, notre/notre/nos, votre/votre/vos, leur/leur/leurs.</li>
+        </ul>
+      </section>
     </div>
+
+    <div class="lang lang-en" style="display:none">
+      <h1>French Grammar</h1>
+      <section id="tenses-en">
+        <h2>Verb Tenses</h2>
+        <table>
+          <tr><th>Tense</th><th>Usage</th><th>Formation</th><th>Example</th></tr>
+          <tr><td>Present</td><td>Actions happening now or general truths.</td><td>Stem + endings (-e, -es, -e, -ons, -ez, -ent)</td><td>I speak.</td></tr>
+          <tr><td>Passé composé</td><td>Completed past actions.</td><td>Auxiliary (to have/to be) + past participle.</td><td>I ate.</td></tr>
+          <tr><td>Imperfect</td><td>Past descriptions or habits.</td><td>Nous stem + endings (-ais, -ais, -ait, -ions, -iez, -aient)</td><td>I was speaking.</td></tr>
+          <tr><td>Simple future</td><td>Future actions.</td><td>Future stem + endings (-ai, -as, -a, -ons, -ez, -ont)</td><td>I will speak.</td></tr>
+          <tr><td>Conditional</td><td>Politeness or hypothetical.</td><td>Future stem + imperfect endings.</td><td>I would like.</td></tr>
+          <tr><td>Present subjunctive</td><td>Doubt or desire after certain expressions.</td><td>Ils stem + endings (-e, -es, -e, -ions, -iez, -ent)</td><td>You must come.</td></tr>
+        </table>
+      </section>
+
+      <section id="prepositions-en">
+        <h2>Prepositions and Contracted Articles</h2>
+        <table>
+          <tr><th>Form</th><th>Usage</th><th>Example</th></tr>
+          <tr><td>à</td><td>Place or destination</td><td>I'm going to Paris.</td></tr>
+          <tr><td>de</td><td>Origin or possession</td><td>I come from Lyon.</td></tr>
+          <tr><td>au / aux</td><td>à + le / les</td><td>I'm going to the cinema; he talks to the children.</td></tr>
+          <tr><td>du / des</td><td>de + le / les</td><td>I'm back from the market; the history of the towns.</td></tr>
+          <tr><td>en</td><td>Feminine countries, transport, material</td><td>I'm going to Italy.</td></tr>
+          <tr><td>chez</td><td>Someone's place</td><td>I'm going to the doctor's.</td></tr>
+        </table>
+      </section>
+
+      <section id="pronouns-en">
+        <h2>Pronouns</h2>
+        <h3>Subject Pronouns</h3>
+        <p>I, you, he/she/one, we, you, they</p>
+
+        <h3>Direct Object Pronouns</h3>
+        <table>
+          <tr><th>Pronoun</th><th>Example</th></tr>
+          <tr><td>me</td><td>He sees me.</td></tr>
+          <tr><td>you</td><td>I know you.</td></tr>
+          <tr><td>him/her/it</td><td>I take it.</td></tr>
+          <tr><td>us</td><td>She helps us.</td></tr>
+          <tr><td>you</td><td>They wait for you.</td></tr>
+          <tr><td>them</td><td>I invite them.</td></tr>
+        </table>
+
+        <h3>Indirect Object Pronouns</h3>
+        <table>
+          <tr><th>Pronoun</th><th>Example</th></tr>
+          <tr><td>me</td><td>He speaks to me.</td></tr>
+          <tr><td>you</td><td>I answer you.</td></tr>
+          <tr><td>him/her</td><td>I write to him.</td></tr>
+          <tr><td>us</td><td>He calls us.</td></tr>
+          <tr><td>you</td><td>I write to you.</td></tr>
+          <tr><td>them</td><td>She explains to them.</td></tr>
+        </table>
+
+        <h3>y / en</h3>
+        <table>
+          <tr><th>Pronoun</th><th>Usage</th><th>Example</th></tr>
+          <tr><td>y</td><td>Replaces a place</td><td>I'm going there.</td></tr>
+          <tr><td>en</td><td>Replaces de + thing or quantity</td><td>I have some.</td></tr>
+        </table>
+      </section>
+
+      <section id="adjectives-en">
+        <h2>Adjectives</h2>
+        <ul>
+          <li>Agree in gender and number: an interesting book / interesting stories.</li>
+          <li>Short adjectives before the noun: a small house, a handsome man.</li>
+          <li>Possessive adjectives: my, your, his/her, our, your, their.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="scripts.js"></script>
 </body>
 </html>
 
